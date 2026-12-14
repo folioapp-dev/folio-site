@@ -236,7 +236,7 @@
     <header class="page-header">
       <p class="page-eyebrow">Legal</p>
       <h1 class="page-title">Privacy Policy</h1>
-      <p class="page-date">Last updated: November 2026</p>
+      <p class="page-date">Last updated: December 2026</p>
       <hr class="brass-rule">
     </header>
 
@@ -258,6 +258,7 @@
           <li><strong>Account information</strong> — your email address and password when you sign up, and the display name you choose.</li>
           <li><strong>Household information</strong> — your household's name, its members, and its invite code.</li>
           <li><strong>Your household's library</strong> — the copies of books your household owns, including format, where each copy lives in your home (e.g. "Bedroom shelf"), notes about the copy (such as who gave it to you), tags and collections. Books you add by hand (title, author and other details you type in) are visible only to your household.</li>
+          <li><strong>Photos of your books</strong> — photos you take or choose of your household's copies (a signature, an inscription, a favourite spine), up to five per copy. Folio shrinks each photo on your device before uploading it, and doesn't upload where or with which camera it was taken.</li>
           <li><strong>Your reading</strong> — your own reading status, star ratings, thoughts, and the dates you started and finished a book.</li>
           <li><strong>Lists and Wishlists</strong> — lists of books you create (shared with your household or kept to yourself) and your Wishlist, which your household can see.</li>
           <li><strong>Recommendations</strong> — books you recommend to household members.</li>
@@ -273,9 +274,10 @@
 
         <p><strong>Permissions on your device</strong></p>
         <ul>
-          <li><strong>Camera</strong> — used only when you tap <em>Scan barcode</em>, to read the barcode on a book. The barcode is read on your device; no photos or video are stored or sent to us.</li>
+          <li><strong>Camera</strong> — used only when you tap <em>Scan barcode</em> or <em>Take a photo</em>. Barcodes are read on your device and nothing is stored. A photo you take is uploaded only when you add it to one of your copies.</li>
+          <li><strong>Photos</strong> — when you tap <em>Choose from Photos</em>, you pick photos in Apple's own photo picker. Folio receives only the photos you choose, never the rest of your photo library, and doesn't need permission to your library to do it.</li>
         </ul>
-        <p>Camera access is optional, and you can turn it off at any time in your device's Settings → Folio. You can still search for books or add them by hand without it.</p>
+        <p>Camera access is optional, and you can turn it off at any time in your device's Settings → Folio. You can still search for books, add them by hand, and choose photos from your library without it.</p>
 
         <p><strong>Information from third parties</strong></p>
         <ul>
@@ -310,7 +312,8 @@
           <li><strong>Your reading is visible to your household.</strong> Your status, star ratings and thoughts on a book can be seen by the other members (only you can change them).</li>
           <li>Lists you mark as shared, and your Wishlist, are visible to your household. Lists you keep to yourself are visible only to you.</li>
           <li>Recommendations are visible to the person who sent them and the person who received them.</li>
-          <li><strong>Joining a household:</strong> when you join another household, the books, locations, tags and collections from your old household move with you into the new one.</li>
+          <li><strong>Photos of your copies</strong> can be seen by everyone in your household, and by no one else.</li>
+          <li><strong>Joining a household:</strong> when you join another household, the books (with their photos), locations, tags and collections from your old household move with you into the new one.</li>
         </ul>
         <div class="callout">
           <p>If you do not wish to share particular information with your household, we recommend not entering it into the app.</p>
@@ -322,7 +325,7 @@
       <div class="policy-section">
         <h2>5. Third-party services</h2>
         <p>Folio uses the following third-party services. Each has its own privacy policy.</p>
-        <p><strong>Supabase</strong> — our database and authentication provider. Your account credentials, library data, and all content you enter into Folio is stored on Supabase infrastructure.<br>
+        <p><strong>Supabase</strong> — our database and authentication provider. Your account credentials, library data, photos of your books, and all content you enter into Folio is stored on Supabase infrastructure.<br>
         <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a></p>
         <p><strong>Google Books API</strong> — used to retrieve book metadata when you scan a barcode or search for a title. Queries include the ISBN or search terms you enter.<br>
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></p>
@@ -335,7 +338,8 @@
       <div class="policy-section">
         <h2>6. Data retention</h2>
         <p>We retain your data for as long as your account is active. If you delete your account, your profile, your reading (statuses, ratings and thoughts), your lists, your Wishlist and your recommendations are permanently deleted.</p>
-        <p>Your household's library belongs to the household, so if other members remain, the household's books, locations, tags and collections stay with them. If you are the last member of your household, deleting your account also permanently deletes the household and its whole library.</p>
+        <p>Your household's library belongs to the household, so if other members remain, the household's books, locations, tags and collections stay with them. If you are the last member of your household, deleting your account also permanently deletes the household and its whole library, including photos.</p>
+        <p>A photo of a book is deleted when you delete it, when its copy is deleted, or when its household is deleted.</p>
         <p>We occasionally take a backup of the Folio database to protect against data loss. Backups are accessible only to the Folio developer, are used only to restore data, and are kept only as long as needed for that, so deleted data may remain in a backup for a while before it's gone for good.</p>
         <p>Crash and performance reports are kept by Sentry for up to 30 days.</p>
       </div>
@@ -362,7 +366,7 @@
         <p><strong>Who is responsible for your data.</strong> The developer of Folio is the "controller" of your personal data. You can reach us at the address in Section 11.</p>
         <p><strong>Why we're allowed to use it.</strong></p>
         <ul>
-          <li><strong>To provide Folio to you</strong> — your account, household, library, reading, lists, Wishlist and recommendations are used so the app can do what you signed up for.</li>
+          <li><strong>To provide Folio to you</strong> — your account, household, library (including photos of your books), reading, lists, Wishlist and recommendations are used so the app can do what you signed up for.</li>
           <li><strong>Our legitimate interests</strong> — crash reports, performance data and app version are used to keep Folio working, secure and up to date. You can object to this (see below).</li>
         </ul>
         <p><strong>Where your data is stored.</strong> Folio's database (Supabase) and crash reporting (Sentry) are based in the United States, so your data is transferred there. These providers protect transferred data with the safeguards approved for this, such as the European Commission's Standard Contractual Clauses and the UK International Data Transfer Addendum.</p>
